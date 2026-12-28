@@ -1,0 +1,232 @@
+[
+  {
+    "year": "2027",
+    "category": "Digital twins",
+    "title": "Serviceability-oriented multimodal data integration for prescriptive road-tunnel maintenance digital twins",
+    "url": "https://doi.org/10.1016/j.tust.2026.108178",
+    "authors": "Huang, M.; Rouhani, M. M.; Li, Z.; Zhu, H.; Zhang, Q.-B.",
+    "journal": "Tunnelling and Underground Space Technology",
+    "note": "Published online in 2026; 2027 issue",
+    "type": "Journal article"
+  },
+  {
+    "year": "2026",
+    "category": "Rock mechanics",
+    "title": "Assessment of mode I fracture toughness of rocks and cementitious materials using an integrated experimental database and hybrid CatBoost models",
+    "url": "https://doi.org/10.1038/s41598-026-83566-4",
+    "authors": "Hasanipanah, M.; Fissha, Y.; Rouhani, M. M.; et al.",
+    "journal": "Scientific Reports",
+    "note": "Published online 8 December 2026",
+    "type": "Journal article"
+  },
+  {
+    "year": "2026",
+    "category": "Tunnelling",
+    "title": "Tunnel boring machine selection under geotechnical uncertainty using fuzzy TOPSIS for comprehensive performance analysis",
+    "url": "https://doi.org/10.1007/s44288-026-00847-1",
+    "authors": "Rouhani, M. M.; Samimi Namin, F.; et al.",
+    "journal": "Discover Geoscience",
+    "note": "Published online 1 December 2026",
+    "type": "Journal article"
+  },
+  {
+    "year": "2026",
+    "category": "Tunnelling",
+    "title": "An intelligent fuzzy TOPSIS framework using similarity and kernel distance measures for disc cutter selection in tunnel boring machines",
+    "url": "https://doi.org/10.1007/s44290-026-00615-7",
+    "authors": "Rouhani, M. M.; Samimi Namin, F.; Fissha, Y.; Kide, Y.; Assefa, F. G.; Gebrehiwot, A.; Mufalo, W.; Gebretsadik, A.",
+    "journal": "Discover Civil Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2026",
+    "category": "Rock mechanics",
+    "title": "Intelligent Assessment of Blast-Induced Flyrock as a Geo-Environmental Hazard Using Optimized Hybrid XGBoost Models",
+    "url": "https://doi.org/10.1007/s11053-026-10757-1",
+    "authors": "Rouhani, M. M.; Hasanipanah, M.; Yin, X.; Dehghani, H.; Rezaei, M.",
+    "journal": "Natural Resources Research",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2026",
+    "category": "Tunnelling",
+    "title": "Predicting disc cutter forces for hard rock TBM cutterhead modeling: a comparative analysis of modified CSM semi-theoretical model and hybrid deep learning approach",
+    "url": "https://doi.org/10.1016/j.tust.2026.107448",
+    "authors": "Rouhani, M. M.; Rostami, J.",
+    "journal": "Tunnelling and Underground Space Technology",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Tunnelling",
+    "title": "Screw Conveyor Speed Prediction for EPB-TBM Excavations Using Hybrid Deep Learning Models",
+    "url": "https://doi.org/10.1016/j.rineng.2025.108064",
+    "authors": "Rouhani, M. M.; Samimi Namin, F.; Chakeri, H.",
+    "journal": "Results in Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Advanced Hybrid Models for Predicting Dynamic Compressive Strength of Rocks: Exploring Various Input Scenarios and Introducing Novel Empirical Approaches",
+    "url": "https://doi.org/10.1016/j.rineng.2025.107947",
+    "authors": "Rouhani, M. M.; Dolatshahi, A.",
+    "journal": "Results in Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Cerchar abrasiveness index prediction based on rock properties leveraging hybrid soft computing techniques",
+    "url": "https://doi.org/10.1038/s41598-025-22098-9",
+    "authors": "Rouhani, M. M.; Dolatshahi, A.; Hasanipanah, M.; Fissha, Y.; Cheepurupalli, N. R.; Saidani, T.",
+    "journal": "Scientific Reports",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "New models for estimating pure shear fracture toughness of confined quasi-brittle PTS specimens: Empirical and machine learning framework",
+    "url": "https://doi.org/10.1016/j.rineng.2025.107418",
+    "authors": "Rouhani, M. M.; Dolatshahi, A.",
+    "journal": "Results in Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Prediction of Rock Blastability Index Using Rock Mechanics Properties and Advanced Machine Learning Techniques",
+    "url": "https://doi.org/10.1007/s00603-025-05032-3",
+    "authors": "Hasanipanah, M.; Rouhani, M. M.; Yin, X.; Rezaei, M.",
+    "journal": "Rock Mechanics and Rock Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Intelligent Prediction of Flyrock Hazards in Surface Mining Using Optimized Gradient Boosting Models",
+    "url": "https://doi.org/10.1007/s11053-025-10546-2",
+    "authors": "Rouhani, M. M.; Hasanipanah, M.; Dehghani, H.",
+    "journal": "Natural Resources Research",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Tunnelling",
+    "title": "TBM performance prediction based on XGBoost models: a case study of the Ghomrud water conveyance tunnel (Lots 3 and 4)",
+    "url": "https://doi.org/10.1007/s10064-025-04338-4",
+    "authors": "Rouhani, M. M.; Farrokh, E.",
+    "journal": "Bulletin of Engineering Geology and the Environment",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Predicting mode I fracture toughness of CCNBD quasi-brittle specimens using hybrid gradient boosting algorithms",
+    "url": "https://doi.org/10.1016/j.tafmec.2025.104966",
+    "authors": "Rouhani, M. M.; Dolatshahi, A.",
+    "journal": "Theoretical and Applied Fracture Mechanics",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2025",
+    "category": "Rock mechanics",
+    "title": "Hybrid CatBoost Models Optimized with Metaheuristics for Predicting Shear Strength in Rock Joints",
+    "url": "https://doi.org/10.1007/s10064-025-04178-2",
+    "authors": "Ding, X.; Hasanipanah, M.; Rouhani, M. M.; Nguyen, T.",
+    "journal": "Bulletin of Engineering Geology and the Environment",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2024",
+    "category": "Tunnelling",
+    "title": "Chisel bits cutting force estimation using XGBoost and different optimization algorithms",
+    "url": "https://doi.org/10.1016/j.compgeo.2024.106465",
+    "authors": "Rouhani, M. M.; Farrokh, E.",
+    "journal": "Computers and Geotechnics",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2024",
+    "category": "Rock mechanics",
+    "title": "A Review: Applications of Fuzzy Theory in Rock Engineering",
+    "url": "https://doi.org/10.1007/s40098-024-00910-z",
+    "authors": "Samimi Namin, F.; Rouhani, M. M.",
+    "journal": "Indian Geotechnical Journal",
+    "note": "Published online 2024; 2025 issue",
+    "type": "Journal article"
+  },
+  {
+    "year": "2023",
+    "category": "Rock mechanics",
+    "title": "Investigate the potential of using fuzzy similarity in decision making under uncertainty for mining projects",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301420723007985",
+    "authors": "Rouhani, M. M.; Samimi Namin, F.",
+    "journal": "Resources Policy",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2022",
+    "category": "Tunnelling",
+    "title": "Evaluation of the effect of injection pressure on surface settlement in excavation with Earth Pressure Balanced Shield Machine (Case study: Tabriz Metro Line 2)",
+    "url": "https://tuse.shahroodut.ac.ir/article_2382.html",
+    "authors": "Amjadi, R.; Samimi Namin, F.; Chakeri, H.; Rouhani, M. M.",
+    "journal": "Journal of Tunneling and Underground Space Engineering",
+    "note": "",
+    "type": "Journal article"
+  },
+  {
+    "year": "2024",
+    "category": "Tunnelling",
+    "title": "New Analytical Methods for Estimating Cutting Forces in Drag Bits",
+    "authors": "Rouhani, M. M.; Farrokh, E.",
+    "journal": "9th Iranian Rock Mechanics Conference",
+    "url": "",
+    "note": "",
+    "type": "Conference paper"
+  },
+  {
+    "year": "2021",
+    "category": "Rock mechanics",
+    "title": "Effect of carbonation weathering cycle on compressive strength of concretes containing microsilica and zeolite powder",
+    "authors": "Dolatshahi, A.; Rouhani, M. M.; Ramezani, E.",
+    "journal": "6th International Conference on Researches in Science and Engineering",
+    "url": "",
+    "note": "",
+    "type": "Conference paper"
+  },
+  {
+    "year": "2021",
+    "category": "Rock mechanics",
+    "title": "Effect of Wetting-Drying Cycle on Point Load Index of Concrete Containing Zeolite Powder",
+    "authors": "Dolatshahi, A.; Ramezani, E.; Rouhani, M. M.",
+    "journal": "6th International Conference on Researches in Science and Engineering",
+    "url": "",
+    "note": "",
+    "type": "Conference paper"
+  },
+  {
+    "year": "2020",
+    "category": "Rock mechanics",
+    "title": "Investigating the Relationship between Physical and Mechanical Properties of Concrete Coating on Waste Accumulation",
+    "authors": "Heidari, M.; Rouhani, M. M.; Sepehri, F.",
+    "journal": "39th National Congress and 4th International Congress of Earth Sciences",
+    "url": "",
+    "note": "",
+    "type": "Conference paper"
+  }
+]
